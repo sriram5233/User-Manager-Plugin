@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+.jost-um-font {
+  font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+#um_table_container{
+    border: 2px solid #1d2327;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+#um_dashboard_page{
+    display: flex;
+    width: 90%;
+    flex-direction: column;
+    align-items: center;
+}
+
+#um_table_container tr{
+    height: auto;
+}
+
+#um_table_container tr th{
+    padding: 20px;
+    border: 2px solid #1d2327;
+    font-size: 20px;
+}
+
+#um_table_container tr td{
+    padding: 10px;
+    border: 2px solid #1d2327;
+    font-size: 17px;
+    color: #1d2327;
+}
+
+#um_header{
+    text-align: center;
+    margin: 30px 0px;
+}
+
+#um_plugin_container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;  
+}
+
+#um_actions_container{
+    
+    color: #1d2327;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#um_action_edit, #um_action_delete{
+    width: auto;
+    height: auto;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 5px;
+    color: rgb(255, 255, 255);
+    background-color: #1d2327;
+    font-size: 30px;
+    transition: 0.5s ease all;
+}
+
+#um_action_edit:hover, #um_action_delete:hover{
+    color: #1d2327;
+    background-color: #ffffff;
+    box-shadow: 0px 0px 5px black;
+}
+
+
+#um_adduser_button{
+    background-color: #1d2327;
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 10px;
+    align-self: flex-end ;
+    cursor: pointer;
+    transition: 0.5s ease all;
+}
+
+#um_adduser_button:hover{
+    color: #1d2327;
+    background-color: #ffffff;
+    box-shadow: 0px 0px 5px black;
+}
+
+
+
+
+/* form styles*/
+
+#um_form_page{
+    display: none;
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#um_form_page > form{
+    width: 60%;
+}
+
+
+.um_form_label_field{
+    width: 100%;
+    font-size:20px;
+    color: #1d2327;
+}
+
+.um_form_input_field{
+    font-size: 20px;
+    width: 100%;
+    margin: 10px 0px;
+    height: 40px;
+}
+
+.um_info_icon{
+    float: right;
+    color: #1d2327b6;
+    cursor: pointer;
+}
+
+.um_select_drop{
+  max-width: 100% !important;
+  box-sizing: border-box;
+  padding: 8px;
+  color: #1d2327 !important;
+  border-radius: 4px;
+  font-size: 20px !important;
+}
+
+.um_select_drop option{
+    color: #1d2327 !important;
+    font-size: 20px;
+}
+
+
+
+#um_form_page_close_button{
+    font-size: 30px;
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+#um_form_page_close_button:hover{
+    color: white;
+    text-shadow: 0px 0px 10px #1d2327;
+}
+
+#um_show_password_text,#um_show_confirm_password_text{
+    cursor: pointer;
+    color: #1d2327;
+    width: 100%;
+    text-align: right;
+}
+
+
+#um_form_submit_button{
+    text-align: center;
+    border-radius: 10px;
+    font-size: 20px;
+    padding: 15px;
+    margin-top: 10px;
+    background-color: #1d2327;
+    color: white;
+    width: 15%;
+    cursor: pointer;
+    transition: 0.5s ease all;
+}
+
+#um_form_submit_button:hover{
+    color: #1d2327;
+    background-color: #ffffff;
+    box-shadow: 0px 0px 5px black;
+}
+
+
+#um_error_container{
+    display: none;
+    width: auto;
+    margin-top: 20px;
+    background-color: rgba(255, 0, 0, 0.3);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+
+#um_error_text{
+    color: red;
+    font-size: 20px;
+    align-items: center;
+}
+
+
+.dashicons-dismiss{
+    font-size: 20px;
+    color: red;
+}
+
+
+/* Confirmation popup */
+
+
+#um_confirmation_popup{
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    background-color: #1d232746;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#um_confirmation_popup_container{
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    width: 40%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#um_confirmation_text{
+    margin-top: 0px;
+    font-size: 20px;
+
+}
+
+
+#um_confirmation_buttons_container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+#um_confirmation_yes_button, #um_confirmation_no_button,#um_confirmation_ok_button{
+    display: none;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    height: 30px;
+    font-size: large;
+    background-color: #1d2327;
+    color: white;
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
